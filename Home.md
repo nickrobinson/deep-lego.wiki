@@ -9,3 +9,9 @@
 
 ## Lots
 * https://washingtondc.craigslist.org/nva/tag/d/17lbs-of-assorted-legos/6508395246.html
+
+## Deep Learning Architectures
+### Mask RCNN
+The idea here is to find a way to segment an image to find a lego piece in the frame and calculate a bounding box.
+
+* https://github.com/matterport/Mask_RCNN
