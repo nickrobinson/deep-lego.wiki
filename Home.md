@@ -7,6 +7,9 @@
 ### Jacques' Setup
 * Software - https://jacquesmattheij.com/sorting-lego-the-software-side
 
+### Tensorflow Lego Recognition
+* Blog Post - https://medium.com/enpit-developer-blog/image-recognition-for-custom-categories-with-tensorflow-68196e589efa
+
 ## Lots
 * https://washingtondc.craigslist.org/nva/tag/d/17lbs-of-assorted-legos/6508395246.html
 
