@@ -18,3 +18,6 @@
 The idea here is to find a way to segment an image to find a lego piece in the frame and calculate a bounding box.
 
 * https://github.com/matterport/Mask_RCNN
+
+## Training Data
+* https://github.com/enpit/tensorflow-for-lego/tree/master/training-data
